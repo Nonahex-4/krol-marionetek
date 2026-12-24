@@ -1,0 +1,73 @@
+Król Marionetek
+Licencja gry, wersja 1.0 z 24 grudnia 2026
+Copyright (c) 2026 Nonahex-4. Wszelkie prawa zastrzeżone.
+
+
+1. Co jest chronione
+
+Wszystkie prawa do gry ma jej autor, Nonahex-4. Dotyczy to całości, każdej wersji
+i każdej części osobno:
+
+a) postacie, ich wygląd i sposób mówienia: Król, narcystyczna (NPD), histrioniczna (HPD),
+   borderline (BPD), antyspołeczny (ASPD), neurotypowi, urzędnik,
+b) teksty: dialogi, scenki, gazetka ścienna, ogłoszenia, akta, podania, opisy dni, skargi,
+c) fabuła, przebieg kampanii i wydarzenia w takiej postaci, w jakiej są w grze,
+d) grafika i animacje: marionetki, pokój, karton, plakaty, przedmioty, litery, interfejs,
+e) muzyka i dźwięki, także te, które gra generuje na bieżąco,
+f) kod: cały plik index.html i pozostałe pliki z tego repozytorium.
+
+
+2. Co wolno każdemu, bez pytania i bez opłat
+
+a) grać w grę, prywatnie i na wizji,
+b) streamować ją i nagrywać na dowolnej platformie,
+c) publikować z niej filmy, klipy, zrzuty ekranu, miniatury, recenzje i poradniki,
+   także gazetki zapisane z gry,
+d) zarabiać na tym: reklamy, subskrypcje, wpłaty widzów, sponsorzy, programy partnerskie.
+
+Warunek: w tytule albo opisie podaj nazwę gry.
+Ta zgoda nie obejmuje wydawania samej muzyki, samych grafik ani samych plików gry.
+
+
+3. Czego nie wolno bez zgody autora na piśmie (wystarczy mail)
+
+a) kopiować gry ani wystawiać jej gdzie indziej: na stronach, portalach z grami,
+   w sklepach, w aplikacjach i w ramce (iframe),
+b) zmieniać jej, tłumaczyć ani robić na jej podstawie innych gier i utworów,
+c) używać postaci, tekstów, grafik, dźwięków i kodu poza grą, na przykład w innych
+   projektach, w reklamach, na ubraniach i gadżetach,
+d) sprzedawać gry, jej części ani dostępu do niej,
+e) usuwać informacji o autorze ani podawać się za niego,
+f) trenować na niej modeli AI ani eksplorować jej tekstów i danych.
+   Autor wyraźnie to zastrzega.
+
+
+4. Co nie należy do autora
+
+Kroje pisma: Sofia Sans, Shantell Sans, Courier Prime, Yeseva One, Sansita Swashed,
+Saira Stencil One. Mają własnych autorów i licencję SIL Open Font License 1.1.
+Noty i pełny tekst tej licencji są na początku pliku index.html.
+
+
+5. Co grozi za złamanie
+
+Kto łamie punkt 3, traci też zgodę z punktu 2. Autor może żądać zaprzestania, usunięcia
+skutków, naprawienia szkody i wydania uzyskanych korzyści (art. 79 ustawy z 4 lutego
+1994 r. o prawie autorskim i prawach pokrewnych) oraz zgłosić naruszenie platformie.
+
+
+6. Zasady ogólne
+
+Obowiązuje prawo polskie. Licencja nie ogranicza dozwolonego użytku ani innych praw,
+których nie da się wyłączyć. Fork w serwisie GitHub wynika z jego regulaminu, ale nie
+pozwala wystawiać gry pod innym adresem. Gra jest udostępniona bez gwarancji.
+Zgody i pytania: https://github.com/Nonahex-4
+
+
+In English (the Polish text prevails)
+
+All rights reserved. This covers the characters, story, writing, art, animation, music,
+sound and code. You may stream, record and monetize gameplay on any platform without
+asking, as long as you name the game. You may not copy, host, embed, modify, translate,
+sell or reuse the game or any part of it, or use it to train AI, without the author's
+written permission. Fonts are licensed separately under the SIL Open Font License 1.1.
